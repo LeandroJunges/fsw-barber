@@ -1,0 +1,7 @@
+{
+    "plugins": [
+        "prettier-pluggin-tailwindcss"
+    ],
+    "tabWidth": 2,
+    "semi": false
+}
